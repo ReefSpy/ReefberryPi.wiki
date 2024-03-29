@@ -1,4 +1,3 @@
-## Install Apache Webserver
 (refer to https://pimylifeup.com/raspberry-pi-apache/)
 ```
 sudo apt install apache2 -y
