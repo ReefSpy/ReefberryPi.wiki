@@ -3,5 +3,5 @@ Reefberry Pi relies on some external software to function.  Before installing Re
 RaspberryPi OS (64-bit) \
 [Install InfluxDB 2.0](https://github.com/ReefSpy/ReefberryPi/wiki/Install-InfluxDB) \
 [MariaDB](https://github.com/ReefSpy/ReefberryPi/wiki/Install-MariaDB) \
-Python 3 \
+Python 3 (will be installed by default on Raspberry Pi OS)\
 [Apache Web Server](https://github.com/ReefSpy/ReefberryPi/wiki/Install-Apache-Webserver)
