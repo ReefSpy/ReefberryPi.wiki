@@ -19,9 +19,9 @@ sudo cp ReefberryPi/controller/* /usr/local/bin/reefberrypi
 
 Create a Python virtual environment, activate it, and install Python dependencies from requirements.txt:
 ```
-python -m venv /usr/local/bin/reefberrypi/venv
+sudo python -m venv /usr/local/bin/reefberrypi/venv
 source /usr/local/bin/reefberrypi/venv/bin/activate
-python -m pip install -r ReefberryPi/controller/requirements.txt
+sudo python -m pip install -r ReefberryPi/controller/requirements.txt
 ```
 
 create an initial config.ini file:
