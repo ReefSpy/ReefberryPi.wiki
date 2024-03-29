@@ -27,7 +27,7 @@ New password:
 Re-enter new password: 
 Password updated successfully!
 ```
-When prompted to remove anopnymous users, press "**y**"
+When prompted to remove anonymous users, press "**y**"
 
 ```
 Remove anonymous users? [Y/n] y
