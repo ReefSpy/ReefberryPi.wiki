@@ -1,7 +1,23 @@
 Reefberry Pi relies on some external software to function.  Before installing Reefberry Pi be sure to follow the following guides to ensure the Raspberry Pi is ready to run the Aquarium controller software.
 
-RaspberryPi OS (64-bit) \
-[Install InfluxDB 2.0](https://github.com/ReefSpy/ReefberryPi/wiki/Install-InfluxDB) \
-[MariaDB](https://github.com/ReefSpy/ReefberryPi/wiki/Install-MariaDB) \
-Python 3 (will be installed by default on Raspberry Pi OS)\
-[Apache Web Server](https://github.com/ReefSpy/ReefberryPi/wiki/Install-Apache-Webserver)
+## RaspberryPi OS (64-bit)
+This is the Operating System.  On Raspberry Pi 3B I have tested with 64-bit Bullseye (Legacy).  On Raspberry Pi 4B I have tested with 64-bit Bookworm.
+
+## InfluxDB 2.0
+This is the database used to store all time stamped data such as temperature probe values, and outlet ON/OFF activity. \
+[Guide for installing InfluxDB 2.0](https://github.com/ReefSpy/ReefberryPi/wiki/Install-InfluxDB) 
+
+## MariaDB
+This is the MySQL compatible database used to store the application configuration. \
+[Guide for installing MariaDB](https://github.com/ReefSpy/ReefberryPi/wiki/Install-MariaDB) 
+
+## Apache Web Server
+Used to serve the React application and webpages. \
+[Guide for installing Apache Web Server](https://github.com/ReefSpy/ReefberryPi/wiki/Install-Apache-Webserver)
+
+## Python 3
+The controller application on the backend in written in Python. \
+Python 3 will be pre-installed by default on Raspberry Pi OS
+
+## NodeJS and NPM
+NodeJS and NPM are used to build the frontend React application.
