@@ -1,7 +1,7 @@
 ## Installation of Influx Database
 (refer to https://pimylifeup.com/raspberry-pi-influxdb/)
 
-Add InfluxDB repository:
+### Add InfluxDB repository:
 ```
 curl https://repos.influxdata.com/influxdata-archive.key | gpg --dearmor | sudo tee /usr/share/keyrings/influxdb-archive-keyring.gpg > /dev/null
 ```
