@@ -10,7 +10,7 @@ echo "deb [signed-by=/usr/share/keyrings/influxdb-archive-keyring.gpg] https://r
 ```
 ```
 sudo apt update -y
-sudo apt install influxdb2
+sudo apt install influxdb2 -y
 ```
 Configure for start on boot: 
 ```
