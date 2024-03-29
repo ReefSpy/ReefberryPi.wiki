@@ -6,7 +6,7 @@ cd ~
 git clone https://github.com/ReefSpy/ReefberryPi.git
 ```
 
-## Setup the aquarium controller backend
+## Setup Backend
 
 create installation directory:
 ```
@@ -55,7 +55,7 @@ Setup the Reefberry Pi service:
  sudo systemctl start reefberrypi.service
 ```
 
-## Setup Reefberry Pi Front End
+## Setup Front End
 ***To save time, it might be better to compile the front end on a more powerful computer such as a Macbook and just copy the output to the Raspberry Pi, but these instructions are writen to do it on the Raspberry Pi***
 
 First we need to install NodeJS and npm:
