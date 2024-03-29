@@ -17,8 +17,10 @@ copy source files to installation directory:
 sudo cp ReefberryPi/controller/* /usr/local/bin/reefberrypi
 ```
 
-Install Python dependencies from requirements.txt:
+Create a Python virtual environment, activate it, and install Python dependencies from requirements.txt:
 ```
+python -m venv /usr/local/bin/reefberrypi/venv
+source /usr/local/bin/reefberrypi/venv/bin/activate
 python -m pip install -r ReefberryPi/controller/requirements.txt
 ```
 
