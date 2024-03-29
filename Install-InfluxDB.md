@@ -29,8 +29,9 @@ Password = reefberry
 Initial Organization Name = reefberrypi
 Initial Bucket Name = test
 ```
-![InfluxDB Setup](./docs/assets/InfluxDB-1.png)
+![InfluxDB Setup](https://github.com/ReefSpy/ReefberryPi/blob/eda312e30b4811c10e18d58ca617424a05b1fe0f/docs/assets/InfluxDB-1.png)
+
 
 Copy your API token, then click **Configure Later**. We will use it when configuring the Reefberry Pi controller.  If you lose the token a new one can always be generated later:
 
-![InfluxDB Setup](./docs/assets/InfluxDB-2.png)
+![InfluxDB Setup](https://github.com/ReefSpy/ReefberryPi/blob/eda312e30b4811c10e18d58ca617424a05b1fe0f/docs/assets/InfluxDB-2.png)
