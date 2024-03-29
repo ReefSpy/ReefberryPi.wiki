@@ -62,8 +62,8 @@ Setup the Reefberry Pi service:
 
 First we need to install NodeJS and npm:
 ```
-sudo apt install nodejs
-sudo apt install npm
+sudo apt install nodejs -y
+sudo apt install npm -y
 ```
 Before we can build the application we need to install the web dependencies (be patient, this part can take a while!):
 ```
