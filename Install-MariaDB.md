@@ -3,7 +3,7 @@
 
 ### Installing MariaDB
 ```
-sudo apt install mariadb-server
+sudo apt install mariadb-server -y
 sudo mysql_secure_installation
 ```
 when prompted for password, just hit **ENTER** (we will add password later): 
