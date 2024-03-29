@@ -1,5 +1,7 @@
 (refer to https://pimylifeup.com/raspberry-pi-mysql/ )
 
+
+### Installing MariaDB
 ```
 sudo apt install mariadb-server
 sudo mysql_secure_installation
@@ -57,7 +59,7 @@ Change the value of bind-address to **0.0.0.0** then save changes (default was 1
 bind-address = 0.0.0.0 
 ```
 
-
+### create service account
 Now login to the database command line as user "root" (use the password we set earlier)
 ```
 sudo mysql -u root -p
@@ -73,7 +75,7 @@ Exit the MariaDB command line:
 quit;
 ```
 
-restart database service:
+### restart database service
 ```
 sudo systemctl restart mariadb
 ```
