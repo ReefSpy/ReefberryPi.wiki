@@ -1,4 +1,3 @@
-## Installation of MariaDB
 (refer to https://pimylifeup.com/raspberry-pi-mysql/ )
 
 ```
