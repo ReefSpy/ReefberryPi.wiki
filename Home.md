@@ -7,7 +7,7 @@
 Reefberry Pi is an aquarium controller built with a Raspberry Pi single board computer. I started this project to learn new skills and see what I could accomplish with this device and off the shelf components. It is a work in progress and I have lots of ideas for things I'd like to implement. Feel free to follow along on this journey!
 
 
-Quick Start Guide:
+## Quick Start Guide:
 
 1. Install and configure the prerequisites listed [here.](https://github.com/ReefSpy/ReefberryPi/wiki/Software-Prerequisites)
 1. [clone](https://github.com/ReefSpy/ReefberryPi/wiki/Clone-Git-repository) the git repository
