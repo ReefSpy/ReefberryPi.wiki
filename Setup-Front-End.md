@@ -1,7 +1,7 @@
 ## Setup Front End
 ***To save time, it might be better to compile the front end on a more powerful computer such as a Macbook and just copy the output to the Raspberry Pi, but these instructions are writen to do it on the Raspberry Pi***
 
-It is assumed the git repository was cloned to the home directory, so lets start there:
+It is assumed the git repository was [cloned](https://github.com/ReefSpy/ReefberryPi/wiki/Clone-Git-repository) to the home directory, so lets start there:
 ```
 cd ~
 ```
