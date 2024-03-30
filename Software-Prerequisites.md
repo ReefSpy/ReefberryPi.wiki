@@ -3,6 +3,8 @@ Reefberry Pi relies on some external software to function.  Before installing Re
 ## RaspberryPi OS (64-bit)
 This is the Operating System.  You must use the 64-bit version of the operating system, and be sure to choose the **Legacy option (Bullseye)**.  [The GPIO library I used is not supported on the newest image (Bookworm) and will not install.  I need to rewrite this portion and will correct this in the future.]  
 
+[Configure Raspberry Pi OS](https://github.com/ReefSpy/ReefberryPi/wiki/Configure-Raspberry-Pi-OS)
+
 ## InfluxDB 2.0
 This is the database used to store all time stamped data such as temperature probe values, and outlet ON/OFF activity. \
 [Guide for installing InfluxDB 2.0](https://github.com/ReefSpy/ReefberryPi/wiki/Install-InfluxDB) 
