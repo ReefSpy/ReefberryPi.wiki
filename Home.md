@@ -9,5 +9,5 @@ Quick Start Guide:
 
 1. Install and configure the prerequisites listed [here.](https://github.com/ReefSpy/ReefberryPi/wiki/Software-Prerequisites)
 1. [clone](https://github.com/ReefSpy/ReefberryPi/wiki/Clone-Git-repository) the git repository
-1. configure the backend
+1. configure the [backend](https://github.com/ReefSpy/ReefberryPi/wiki/Setup-Backend)
 1. configure the [frontend](https://github.com/ReefSpy/ReefberryPi/wiki/Setup-Front-End)
