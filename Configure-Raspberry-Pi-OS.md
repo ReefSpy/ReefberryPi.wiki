@@ -1,7 +1,7 @@
 These instructions are written assuming the username is "**pi**" and password is "**reefberry**".  If you decide to use different credentials, you will need to substitute them in the appropriate places throughout the guides.
 
 ## Increase Swap Space
-If running on Raspberry Pi 3, increase the swap space since the default 100MB is not enough to run all the required tasks. \
+If running on Raspberry Pi 3, increase the swap space since the default 100MB is not enough to run all the required tasks an the system may freeze. \
 [Increase Swap Space on Raspberry Pi 3](https://github.com/ReefSpy/ReefberryPi/wiki/Increase-Raspberry-Pi-Swap-Space)
 
 ## Update Raspberry Pi OS
