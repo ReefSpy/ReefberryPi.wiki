@@ -17,3 +17,4 @@ Reefberry Pi is an aquarium controller built with a Raspberry Pi single board co
 ## Wiring Diagrams
 1. [Outlets](https://github.com/ReefSpy/ReefberryPi/wiki/Wiring-%E2%80%90-Outlets)
 1. [Analog Sensors - PH](https://github.com/ReefSpy/ReefberryPi/wiki/Wiring-%E2%80%90-Analog-Sensors-(PH))
+1. [DHT 22 Temperature and Humidity Sensor](https://github.com/ReefSpy/ReefberryPi/wiki/Wiring-%E2%80%90-DHT22)
