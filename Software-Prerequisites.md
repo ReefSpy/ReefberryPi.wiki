@@ -1,6 +1,6 @@
 Reefberry Pi relies on some external software to function.  Before installing Reefberry Pi be sure to follow the following guides to ensure the Raspberry Pi is ready to run the Aquarium controller software.
 
-## 1. RaspberryPi OS (64-bit)
+## 1. RaspberryPi OS (Bookworm 64-bit)
 This is the Operating System.  You must use the **64-bit** version of the operating system, and be sure to choose the **Legacy option (Bullseye)**.  [The GPIO library I used is not supported on the newest image (Bookworm) and will not install.  I need to rewrite this portion and will correct this in the future.]  
 
 [Configure Raspberry Pi OS](https://github.com/ReefSpy/ReefberryPi/wiki/Configure-Raspberry-Pi-OS)
