@@ -32,7 +32,7 @@ Enter the following values, and save (be sure to add the **InfluxDB API Token** 
 appuid = 
 influxdb_host = http://localhost:8086
 influxdb_org = reefberrypi
-influxdb_token = REPLACE_WITH_YOUR_TOKEN_FROM EARLIER
+influxdb_token = <<REPLACE_WITH_YOUR_TOKEN>>
 mqtt_broker_host = localhost
 mysql_host = localhost
 mysql_user = pi
