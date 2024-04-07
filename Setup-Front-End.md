@@ -1,8 +1,8 @@
 ## Setup Front End
-***To save time, it might be better to compile the front end on a more powerful computer such as a Macbook and just copy the output to the Raspberry Pi, but these instructions are writen to do it on the Raspberry Pi***
+***Compiling the front end is resource intensive.  It might be better to compile the front end on a more powerful computer such as a Macbook and just copy the output of the build to the Raspberry Pi, I have had issues where it fails to compile on a Raspberry Pi 3 due to Out of Memory Errors. These instructions are written to do it on the Raspberry Pi and it should complete successfully on a Raspberry Pi 4*** .
 
 It is assumed the git repository was [cloned](https://github.com/ReefSpy/ReefberryPi/wiki/Clone-Git-repository) to the home directory, so lets start there:
-```
+``` 
 cd ~
 ```
 
