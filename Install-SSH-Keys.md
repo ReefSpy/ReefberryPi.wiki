@@ -31,4 +31,23 @@ You can now log into the pi with the key instead of a password.  Point to the pr
 ssh -i /Users/myaccount/.ssh/rasp_pi pi@rasp_pi.local
 ```
 
+Finally, we can configure our host system (MacBook) so we no longer need to specify the keyhole each time we connect:
+```
+nano /Users/myaccount/.ssh/config
+```
+
+Append the **IdentityFile** path to the file or add it it it does not exist: \
+example:
+```
+Host rasp_pi.local
+  HostName rasp_pi.local
+  User pi
+  IdentityFile /Users/myaccount/.ssh/rasp_pi
+```
+
+Now you can login without entering password or key path: \
+example:
+```
+ssh pi@rasp_pi.local
+```
 
