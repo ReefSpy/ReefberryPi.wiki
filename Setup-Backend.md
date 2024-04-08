@@ -39,6 +39,7 @@ mysql_user = pi
 mysql_password = reefberry
 mysql_database = reefberrypi
 mysql_port = 3306
+flask_port = 5000
 ```
 
 Give ownership of the installation directory to user **pi** and make the start script executable:
