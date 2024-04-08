@@ -9,18 +9,26 @@ create installation directory:
 ```
 sudo mkdir /usr/local/bin/reefberrypi
 ```
-copy source files to installation directory:
-```
-sudo cp ReefberryPi/controller/* /usr/local/bin/reefberrypi
-```
 
 Create a Python virtual environment, activate it, and install Python dependencies from requirements.txt:
 ```
-sudo python -m venv /usr/local/bin/reefberrypi/venv
-source /usr/local/bin/reefberrypi/venv/bin/activate
+sudo python -m venv ReefberryPi/controller/venv
+source ReefberryPi/controller/venv/bin/activate
 sudo python -m pip install -r ReefberryPi/controller/requirements.txt
 ```
 
+Compile the source files to a single executable and deactivate the virtual environment:
+
+```
+cd ReefberryPi/controller
+pyinstaller --onefile RBP_controller.py
+deactivate
+```
+
+copy executable to the installation directory:
+```
+sudo cp dist/RBP_controller /usr/local/bin/reefberrypi
+```
 create an initial config.ini file:
 ```
 sudo nano /usr/local/bin/reefberrypi/config.ini
@@ -42,15 +50,19 @@ mysql_port = 3306
 flask_port = 5000
 ```
 
-Give ownership of the installation directory to user **pi** and make the start script executable:
+Give ownership of the installation directory to user **pi** :
 ```
 sudo chown -R pi: /usr/local/bin/reefberrypi/
-sudo chmod +x /usr/local/bin/reefberrypi/rbp-start.sh
 ```
 
 Setup the Reefberry Pi service:
 ```
- sudo cp /usr/local/bin/reefberrypi/reefberrypi.service /etc/systemd/system/
- sudo systemctl enable reefberrypi.service
- sudo systemctl start reefberrypi.service
+sudo cp reefberrypi.service /etc/systemd/system/
+sudo systemctl enable reefberrypi.service
+sudo systemctl start reefberrypi.service
+```
+
+Check status of ReefberryPi service:
+```
+sudo systemctl status reefberrypi
 ```
