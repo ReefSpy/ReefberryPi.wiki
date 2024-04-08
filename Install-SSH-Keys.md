@@ -6,16 +6,18 @@ Generate public and private keys on the host system (example: MacBook)
 ssh-keygen
 ```
 
-Give the file a name. Name it something meaningful such as rasp_pi. \
-example:
+Give the file a name. Name it something meaningful such as rasp_pi. 
+
+_example_:
 ```
 /Users/myaccount/.ssh/rasp_pi
 ```
 
 When it asks for a **passphrase**, you can leave this **empty**.  (If you enter a passphrase, you will also need to enter this each time along with the key.)
 
-Keys will now be generated with the name provided at the location entered earlier. \
-example:
+Keys will now be generated with the name provided at the location entered earlier. 
+
+_example_:
 ```
 /Users/myaccount/.ssh/rasp_pi
 /Users/myaccount/.ssh/rasp_pi.pub
@@ -36,8 +38,9 @@ Finally, we can configure our host system (MacBook) so we no longer need to spec
 nano /Users/myaccount/.ssh/config
 ```
 
-Append the **IdentityFile** path to the file or add it it it does not exist: \
-example:
+Append the **IdentityFile** path to the file or add it it it does not exist: 
+
+_example_:
 ```
 Host rasp_pi.local
   HostName rasp_pi.local
@@ -45,8 +48,9 @@ Host rasp_pi.local
   IdentityFile /Users/myaccount/.ssh/rasp_pi
 ```
 
-Now you can login without entering password or key path: \
-example:
+Now you can login without entering password or key path: 
+
+_example_:
 ```
 ssh pi@rasp_pi.local
 ```
