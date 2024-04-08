@@ -23,12 +23,12 @@ _example_:
 /Users/myaccount/.ssh/rasp_pi.pub
 ```
 
-Install the public key onto the Raspberry Pi.  Point to the public key and set the login credentials for the raspberry pi we are installing the key onto:
+Install the public key onto the Raspberry Pi.  (Point to the public key and set the login credentials for the raspberry pi we are installing the key onto):
 ```
 ssh-copy-id -i /Users/myaccount/.ssh/rasp_pi.pub pi@rasp_pi.local
 ```
 
-You can now log into the pi with the key instead of a password.  Point to the private key, and use the user credentials for the raspberry pi:
+You can now log into the pi with the key instead of a password.  (Point to the private key, and use the user credentials for the raspberry pi):
 ```
 ssh -i /Users/myaccount/.ssh/rasp_pi pi@rasp_pi.local
 ```
